@@ -19,6 +19,7 @@ These plugins haven't been tested to ensure they work properly on iPhone, and pl
 
 - [Exotel Plugin](https://noorahealth.github.io/scto-exotel)
 - [Freshdesk Ticket Plugin]({{ site.baseurl }}/freshdesk-ticket/)
+- [Follow Up Plugin]({{ site.baseurl }}/follow_up_plugin/)
 - [RES Signup Plugin]({{ site.baseurl }}/res-signup/)
 - [WhatsApp Template Message Plugin]({{ site.baseurl }}/whatsapp-message/)
 
